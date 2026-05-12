@@ -1,0 +1,101 @@
+Professor ID,Professor Name,Email,Phone Number,Assigned Courses
+1001,Prof. Mahmoud El-Sayed,mahmoud.el-sayed@university.edu,+20 15 626 6549,"Fluid Mechanics, Microprocessors, Digital Logic Design"
+1002,Prof. Hassan Hamad,hassan.hamad@university.edu,+20 15 596 9031,"Fluid Mechanics, Microprocessors, Structural Analysis, Soil Mechanics"
+1003,Prof. Amr Fawzy,amr.fawzy@university.edu,+20 11 121 8547,"Microprocessors, Digital Logic Design, Structural Analysis"
+1004,Prof. Fatma Hegazi,fatma.hegazi@university.edu,+20 12 545 5524,"Microprocessors, Soil Mechanics, Digital Logic Design"
+1005,Prof. Tarek Hamad,tarek.hamad@university.edu,+20 15 183 9703,"Digital Logic Design, Renewable Energy Systems, Structural Analysis"
+1006,Prof. Mahmoud Gaber,mahmoud.gaber@university.edu,+20 10 893 1035,"Fluid Mechanics, Digital Logic Design, Structural Analysis"
+1007,Prof. Khaled Hegazi,khaled.hegazi@university.edu,+20 15 212 8077,Fluid Mechanics
+1008,Prof. Hoda Gaber,hoda.gaber@university.edu,+20 12 251 6759,"Thermodynamics, Microprocessors, Soil Mechanics"
+1009,Prof. Sara El-Sayed,sara.el-sayed@university.edu,+20 10 317 6802,Soil Mechanics
+1010,Prof. Yasser Zaki,yasser.zaki@university.edu,+20 15 113 6748,"Renewable Energy Systems, Digital Logic Design, Soil Mechanics, Structural Analysis"
+1011,Prof. Hassan Ibrahim,hassan.ibrahim@university.edu,+20 11 847 1195,"Microprocessors, Soil Mechanics, Structural Analysis"
+1012,Prof. Mahmoud Zaki,mahmoud.zaki@university.edu,+20 10 783 3593,"Digital Logic Design, Renewable Energy Systems, Thermodynamics, Structural Analysis"
+1013,Prof. Nour Ibrahim,nour.ibrahim@university.edu,+20 12 963 2837,"Microprocessors, Thermodynamics, Structural Analysis"
+1014,Prof. Omar Khalil,omar.khalil@university.edu,+20 11 660 4478,"Microprocessors, Digital Logic Design, Fluid Mechanics"
+1015,Prof. Mohamed Abdel-Aziz,mohamed.abdel-aziz@university.edu,+20 12 695 4550,"Structural Analysis, Fluid Mechanics, Thermodynamics, Soil Mechanics"
+1016,Prof. Amr Gaber,amr.gaber@university.edu,+20 10 781 1835,"Structural Analysis, Soil Mechanics, Digital Logic Design"
+1017,Prof. Sara Abdel-Aziz,sara.abdel-aziz@university.edu,+20 15 455 9770,"Fluid Mechanics, Renewable Energy Systems"
+1018,Prof. Ahmed Mansour,ahmed.mansour@university.edu,+20 11 242 6959,"Thermodynamics, Digital Logic Design, Renewable Energy Systems, Structural Analysis"
+1019,Prof. Nour Fawzy,nour.fawzy@university.edu,+20 15 274 8354,"Fluid Mechanics, Thermodynamics, Renewable Energy Systems, Structural Analysis"
+1020,Prof. Hassan Soliman,hassan.soliman@university.edu,+20 11 446 3634,"Soil Mechanics, Renewable Energy Systems, Digital Logic Design, Fluid Mechanics"
+1021,Prof. Mohamed Salem,mohamed.salem@university.edu,+20 11 313 7021,"Microprocessors, Structural Analysis, Digital Logic Design, Soil Mechanics"
+1022,Prof. Mahmoud Soliman,mahmoud.soliman@university.edu,+20 11 593 4103,"Renewable Energy Systems, Microprocessors, Soil Mechanics, Structural Analysis"
+1023,Prof. Mohamed Gaber,mohamed.gaber@university.edu,+20 12 652 9786,"Fluid Mechanics, Thermodynamics"
+1024,Prof. Mona Ibrahim,mona.ibrahim@university.edu,+20 15 478 4115,"Soil Mechanics, Structural Analysis"
+1025,Prof. Ahmed Hegazi,ahmed.hegazi@university.edu,+20 10 927 1622,Microprocessors
+1026,Prof. Hassan Fawzy,hassan.fawzy@university.edu,+20 10 939 9179,"Microprocessors, Renewable Energy Systems, Structural Analysis"
+1027,Prof. Amr El-Sayed,amr.el-sayed@university.edu,+20 12 669 6640,"Digital Logic Design, Structural Analysis"
+1028,Prof. Nour Gaber,nour.gaber@university.edu,+20 10 620 8031,Structural Analysis
+1029,Prof. Mona Zaki,mona.zaki@university.edu,+20 12 409 4658,"Soil Mechanics, Renewable Energy Systems, Thermodynamics"
+1030,Prof. Mona Mansour,mona.mansour@university.edu,+20 12 458 7503,"Digital Logic Design, Soil Mechanics"
+1031,Prof. Yasser El-Sayed,yasser.el-sayed@university.edu,+20 15 713 9065,Renewable Energy Systems
+1032,Prof. Mona Khalil,mona.khalil@university.edu,+20 15 408 3895,"Fluid Mechanics, Structural Analysis"
+1033,Prof. Omar Abdel-Aziz,omar.abdel-aziz@university.edu,+20 11 175 3346,"Fluid Mechanics, Microprocessors"
+1034,Prof. Yasser Hegazi,yasser.hegazi@university.edu,+20 10 827 3661,"Soil Mechanics, Fluid Mechanics, Renewable Energy Systems, Digital Logic Design"
+1035,Prof. Mona El-Sayed,mona.el-sayed@university.edu,+20 15 611 7687,"Digital Logic Design, Fluid Mechanics, Structural Analysis"
+1036,Prof. Ahmed Zaki,ahmed.zaki@university.edu,+20 10 710 1539,"Digital Logic Design, Structural Analysis, Thermodynamics"
+1037,Prof. Fatma Soliman,fatma.soliman@university.edu,+20 15 894 8203,"Microprocessors, Digital Logic Design"
+1038,Prof. Tarek Khalil,tarek.khalil@university.edu,+20 11 849 4014,"Microprocessors, Digital Logic Design, Fluid Mechanics, Thermodynamics"
+1039,Prof. Laila El-Sayed,laila.el-sayed@university.edu,+20 10 515 6586,"Microprocessors, Structural Analysis, Thermodynamics, Renewable Energy Systems"
+1040,Prof. Fatma Nasr,fatma.nasr@university.edu,+20 11 555 8725,"Fluid Mechanics, Soil Mechanics, Structural Analysis"
+1041,Prof. Fatma Zaki,fatma.zaki@university.edu,+20 11 811 5911,"Thermodynamics, Fluid Mechanics"
+1042,Prof. Sara Zaki,sara.zaki@university.edu,+20 12 925 1581,"Fluid Mechanics, Digital Logic Design, Microprocessors"
+1043,Prof. Ahmed Salem,ahmed.salem@university.edu,+20 12 805 9240,"Renewable Energy Systems, Thermodynamics, Microprocessors"
+1044,Prof. Mahmoud Mansour,mahmoud.mansour@university.edu,+20 11 629 2111,"Renewable Energy Systems, Digital Logic Design"
+1045,Prof. Mohamed Ibrahim,mohamed.ibrahim@university.edu,+20 12 292 8133,"Soil Mechanics, Fluid Mechanics, Renewable Energy Systems"
+1046,Prof. Hassan El-Sayed,hassan.el-sayed@university.edu,+20 10 586 8791,Fluid Mechanics
+1047,Prof. Mona Hegazi,mona.hegazi@university.edu,+20 12 281 1537,"Structural Analysis, Fluid Mechanics, Digital Logic Design, Soil Mechanics"
+1048,Prof. Tarek Soliman,tarek.soliman@university.edu,+20 11 290 6757,Microprocessors
+1049,Prof. Sara Mansour,sara.mansour@university.edu,+20 12 899 3510,"Thermodynamics, Structural Analysis, Soil Mechanics, Digital Logic Design"
+1050,Prof. Sara Gaber,sara.gaber@university.edu,+20 15 428 5762,Fluid Mechanics
+1051,Prof. Tarek Hegazi,tarek.hegazi@university.edu,+20 15 806 2429,Thermodynamics
+1052,Prof. Ahmed El-Sayed,ahmed.el-sayed@university.edu,+20 10 915 6083,"Thermodynamics, Renewable Energy Systems"
+1053,Prof. Amr Ibrahim,amr.ibrahim@university.edu,+20 12 879 6468,"Renewable Energy Systems, Thermodynamics, Soil Mechanics"
+1054,Prof. Omar Ibrahim,omar.ibrahim@university.edu,+20 12 609 3699,"Renewable Energy Systems, Microprocessors, Digital Logic Design"
+1055,Prof. Fatma El-Sayed,fatma.el-sayed@university.edu,+20 10 168 9967,"Structural Analysis, Digital Logic Design"
+1056,Prof. Hoda Soliman,hoda.soliman@university.edu,+20 15 732 4634,Thermodynamics
+1057,Prof. Omar Soliman,omar.soliman@university.edu,+20 11 262 4471,"Fluid Mechanics, Renewable Energy Systems, Microprocessors, Structural Analysis"
+1058,Prof. Mohamed El-Sayed,mohamed.el-sayed@university.edu,+20 10 839 4376,Digital Logic Design
+1059,Prof. Mohamed Hegazi,mohamed.hegazi@university.edu,+20 15 715 9039,Soil Mechanics
+1060,Prof. Tarek Salem,tarek.salem@university.edu,+20 15 557 1541,"Fluid Mechanics, Thermodynamics, Renewable Energy Systems, Structural Analysis"
+1061,Prof. Amr Soliman,amr.soliman@university.edu,+20 12 168 8907,"Soil Mechanics, Digital Logic Design, Structural Analysis"
+1062,Prof. Laila Zaki,laila.zaki@university.edu,+20 12 609 7757,"Soil Mechanics, Thermodynamics, Digital Logic Design, Microprocessors"
+1063,Prof. Fatma Salem,fatma.salem@university.edu,+20 10 962 7942,"Soil Mechanics, Thermodynamics"
+1064,Prof. Hoda Mansour,hoda.mansour@university.edu,+20 15 852 4900,Renewable Energy Systems
+1065,Prof. Amr Salem,amr.salem@university.edu,+20 10 380 2104,"Renewable Energy Systems, Fluid Mechanics, Digital Logic Design, Soil Mechanics"
+1066,Prof. Ahmed Fawzy,ahmed.fawzy@university.edu,+20 15 180 2769,"Thermodynamics, Digital Logic Design, Structural Analysis, Renewable Energy Systems"
+1067,Prof. Ahmed Soliman,ahmed.soliman@university.edu,+20 12 122 8787,"Soil Mechanics, Digital Logic Design, Fluid Mechanics, Thermodynamics"
+1068,Prof. Fatma Hamad,fatma.hamad@university.edu,+20 10 990 9400,Structural Analysis
+1069,Prof. Tarek Gaber,tarek.gaber@university.edu,+20 15 484 5750,"Fluid Mechanics, Structural Analysis, Renewable Energy Systems, Thermodynamics"
+1070,Prof. Hassan Khalil,hassan.khalil@university.edu,+20 15 775 2074,Microprocessors
+1071,Prof. Khaled Nasr,khaled.nasr@university.edu,+20 15 538 4418,Microprocessors
+1072,Prof. Omar Hegazi,omar.hegazi@university.edu,+20 15 849 8540,"Renewable Energy Systems, Fluid Mechanics, Structural Analysis, Digital Logic Design"
+1073,Prof. Yasser Salem,yasser.salem@university.edu,+20 11 994 9082,"Thermodynamics, Microprocessors"
+1074,Prof. Amr Zaki,amr.zaki@university.edu,+20 10 916 2240,"Microprocessors, Renewable Energy Systems, Fluid Mechanics, Digital Logic Design"
+1075,Prof. Fatma Ibrahim,fatma.ibrahim@university.edu,+20 10 462 2449,"Microprocessors, Fluid Mechanics, Structural Analysis, Renewable Energy Systems"
+1076,Prof. Mohamed Zaki,mohamed.zaki@university.edu,+20 15 839 3102,Renewable Energy Systems
+1077,Prof. Khaled Soliman,khaled.soliman@university.edu,+20 12 562 9150,"Thermodynamics, Fluid Mechanics"
+1078,Prof. Hassan Mansour,hassan.mansour@university.edu,+20 11 768 7315,Soil Mechanics
+1079,Prof. Ahmed Khalil,ahmed.khalil@university.edu,+20 11 185 9321,Fluid Mechanics
+1080,Prof. Khaled Khalil,khaled.khalil@university.edu,+20 11 847 5053,"Microprocessors, Digital Logic Design, Fluid Mechanics"
+1081,Prof. Sara Nasr,sara.nasr@university.edu,+20 10 611 4287,Fluid Mechanics
+1082,Prof. Tarek Zaki,tarek.zaki@university.edu,+20 10 325 2528,"Structural Analysis, Digital Logic Design, Thermodynamics"
+1083,Prof. Laila Fawzy,laila.fawzy@university.edu,+20 10 519 1726,"Digital Logic Design, Renewable Energy Systems, Soil Mechanics, Structural Analysis"
+1084,Prof. Amr Abdel-Aziz,amr.abdel-aziz@university.edu,+20 11 607 8269,"Fluid Mechanics, Renewable Energy Systems, Structural Analysis"
+1085,Prof. Laila Abdel-Aziz,laila.abdel-aziz@university.edu,+20 11 780 8538,Fluid Mechanics
+1086,Prof. Omar Salem,omar.salem@university.edu,+20 10 306 3008,"Thermodynamics, Structural Analysis"
+1087,Prof. Sara Fawzy,sara.fawzy@university.edu,+20 15 576 9559,"Microprocessors, Thermodynamics, Digital Logic Design"
+1088,Prof. Mahmoud Hamad,mahmoud.hamad@university.edu,+20 11 712 3983,Renewable Energy Systems
+1089,Prof. Khaled Hamad,khaled.hamad@university.edu,+20 11 159 9927,Soil Mechanics
+1090,Prof. Omar Mansour,omar.mansour@university.edu,+20 12 787 5774,"Soil Mechanics, Renewable Energy Systems"
+1091,Prof. Omar Fawzy,omar.fawzy@university.edu,+20 15 365 5527,"Structural Analysis, Renewable Energy Systems, Fluid Mechanics"
+1092,Prof. Laila Salem,laila.salem@university.edu,+20 12 936 9393,Renewable Energy Systems
+1093,Prof. Mahmoud Khalil,mahmoud.khalil@university.edu,+20 10 251 8034,"Structural Analysis, Fluid Mechanics, Thermodynamics"
+1094,Prof. Tarek Nasr,tarek.nasr@university.edu,+20 12 159 2141,Renewable Energy Systems
+1095,Prof. Laila Gaber,laila.gaber@university.edu,+20 15 457 2228,Thermodynamics
+1096,Prof. Khaled Abdel-Aziz,khaled.abdel-aziz@university.edu,+20 12 767 5056,Renewable Energy Systems
+1097,Prof. Mona Nasr,mona.nasr@university.edu,+20 15 848 9820,"Fluid Mechanics, Soil Mechanics"
+1098,Prof. Hoda El-Sayed,hoda.el-sayed@university.edu,+20 15 811 2507,"Soil Mechanics, Fluid Mechanics"
+1099,Prof. Fatma Abdel-Aziz,fatma.abdel-aziz@university.edu,+20 15 616 7237,"Soil Mechanics, Thermodynamics, Renewable Energy Systems"
+1100,Prof. Hassan Salem,hassan.salem@university.edu,+20 12 475 9710,"Thermodynamics, Fluid Mechanics, Digital Logic Design"
